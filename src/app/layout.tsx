@@ -10,6 +10,8 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://lucas-menossi-omega-sand.vercel.app"),
+
   title: {
     default: "Lucas Menossi",
     template: "%s | Lucas Menossi",
@@ -27,6 +29,16 @@ export const metadata: Metadata = {
     "SaaS",
     "Fullstack Engineer",
   ],
+
+  openGraph: {
+    title: "Lucas Menossi",
+    description:
+      "Frontend-focused Fullstack Engineer specializing in SaaS and financial systems.",
+    url: "https://lucas-menossi-omega-sand.vercel.app",
+    siteName: "Lucas Menossi Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
